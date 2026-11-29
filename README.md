@@ -4,9 +4,15 @@ Counts unique visitors in a video file or a live RTSP stream by their faces, and
 
 Each frame goes through: face detection (YOLOv8n-face, with 5 landmarks) → tracking → ArcFace embedding (InsightFace `w600k_mbf`) → matching against known faces, or registering a new one → entry and exit events. Everything runs on the CPU with ONNX Runtime and OpenCV.
 
+## Demo
+
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=5NiQdZoi0jU&feature=youtu.be).
+
 ## Setup
 
 Python 3.11 or 3.12.
+
+Both ONNX model weights are included in the repository under `models/`. The download script below can fetch them if needed.
 
 ```bash
 python -m venv .venv

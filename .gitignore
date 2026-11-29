@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 out/
+demo-eval/
+eval-check/
+recovery-check/
+run-check/
